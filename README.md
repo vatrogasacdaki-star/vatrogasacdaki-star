@@ -22,3 +22,9 @@ Energy-optimization SaaS for factories.
 Node.js · TypeScript · Linux (Ubuntu) · Nginx · PostgreSQL · Docker · Playwright · Stripe · AI/LLM integration · WCAG accessibility audits
 
 📧 danijeldobromirovic@yahoo.com
+
+---
+
+## Portfolio · Selected project case studies
+
+
